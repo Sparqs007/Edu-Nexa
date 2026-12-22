@@ -1,0 +1,8 @@
+{
+  "name": "Remix EduNexa Learning Platform",
+  "description": "A comprehensive multi-tenant school management, video course hosting, and live classroom web application with strict role-based access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
